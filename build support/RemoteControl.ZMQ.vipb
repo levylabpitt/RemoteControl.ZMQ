@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2018" Created_Date="2023-11-21 19:39:20" Modified_Date="2026-12-14 15:40:15" Creator="Patrick Irvin" Comments="" ID="12460044039675b24e824f5a32e72284">
+<VI_Package_Builder_Settings Version="2018" Created_Date="2023-11-21 19:39:20" Modified_Date="2026-12-14 15:43:27" Creator="Patrick Irvin" Comments="" ID="51e2760d2db93a2f6efa5f0d633f99fa">
   <Library_General_Settings>
     <Package_File_Name>Levylab_lib_remote_control_zmq</Package_File_Name>
-    <Library_Version>1.5.6.39</Library_Version>
+    <Library_Version>1.5.6.40</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\src</Library_Source_Folder>
     <Library_Output_Folder>..\builds\Package</Library_Output_Folder>
@@ -252,7 +252,7 @@
         <Path>..\src\ZMQ.ContextManager</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>E26D52864960CEFC7750087078E86887</GUID>
+      <GUID>D785F587E25EAFC19C672E671A64FE32</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -315,7 +315,7 @@
         <Path>..\src\RemoteControl.ZMQ\private</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>20A3910B0E3249CA8E608FC0C07BE92A</GUID>
+      <GUID>566330A108385FAACDD82D0BFC8A8B3F</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -420,7 +420,7 @@
         <Path>..\src\RemoteControl.ZMQ\Methods (Overrides)\Get Connections.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>F809C84CE6684FD1AD64421D990097E0</GUID>
+      <GUID>A65914B8D7F332239017BB9F3E0DAEE6</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -497,7 +497,7 @@
         <Path>..\src\RemoteControl.ZMQ\Tests\ZMQ Req Test.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>E1D8F7A8F1CB30C605BA5BB3AE131929</GUID>
+      <GUID>04628C1BD8149D3C2AA74C507F88B932</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -602,7 +602,7 @@
         <Path>..\src\ZMQ.ContextManager\private</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>FC91C2CC178E190FE4DF14054D0646EE</GUID>
+      <GUID>519899C797FD53B3020EC12C5F7333B0</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>4</Parent_Palette_Index>
@@ -679,7 +679,7 @@
         <Path>..\src\ZMQ.ContextManager\private\ReftoDVR.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>EBC091312729912D5D1BE6A477CD6009</GUID>
+      <GUID>29142107B1FA5523FB29E81C941DCFB0</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -770,7 +770,7 @@
         <Path>..\src\RemoteControl.ZMQ\private\Build Endpoint.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>130DFB26C6DD922758AAB6CC63DC8503</GUID>
+      <GUID>F0E911982E0E3F8DBA6C99E4687DE56D</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
